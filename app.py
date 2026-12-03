@@ -8,6 +8,9 @@ app = Flask(__name__)
 @app.route("/")
 
 def chat():
+    total = 0
+    for i in range(2_000_000):
+        total += i % 7
 
     return "(auto deployed) Hello! I'm the mini chatbot for the Cloud Infrastructure Management class. How can I help you?"
 
